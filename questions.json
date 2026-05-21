@@ -1,0 +1,41 @@
+{
+  "heading": "G10Active and Passive Voice(Writing)",
+  "topics": [
+    {
+      "heading": "Active and Passive Voice(Writing)",
+      "questions": [
+        {
+          "questionNo": 1,
+          "type": "short",
+          "question": "Create a sentence with the word “Ensconced”, meaning - Settled securely, comfortably, or firmly in a place; sometimes with a sense of being hidden or sheltered.",
+          "text_area": "",
+          "answer": ["Ensconced: The professor was ensconced in his study, surrounded by piles of rare manuscripts."]
+        },
+        {
+          "questionNo": 2,
+          "type": "short",
+          "question": "Create a sentence with the word “Ostentation”, meaning - A showy or pretentious display meant to impress others; excessive or boastful exhibition.",
+          "text_area": "",
+          "answer": ["Ostentation: His ostentation was evident in the diamond‑studded watch he flashed at every meeting."]
+        },
+        {
+          "questionNo": 3,
+          "type": "short",
+          "question": "Create a sentence with the word “Subduedly”, meaning - In a quiet, restrained, or softened manner; showing control or lack of intensity.",
+          "text_area": "",
+          "answer": ["She nodded subduedly, unwilling to draw attention to her quiet agreement."]
+        },
+        {
+          "questionNo": 4,
+          "type": "long",
+          "question": "<b>Read the following passage (adapted) from “A Study in Scarlet” by Sir Arthur Conan Doyle:</b><br><i>A milk boy passed the lane behind the hotel on his morning route. He noticed a ladder against one of the second-floor windows. Someone had opened the window from inside. A tall man descended the ladder slowly and quietly. The man wore a long brownish coat and carried a leather bag. The boy mistook him for a carpenter at work. He gave the matter little attention at the time. Later, a detective questioned the boy about the incident. The boy described the man's reddish face and brownish coat in detail. The detective recorded every observation carefully.</i><br><br>Once you have identified the active constructs, rewrite the entire passage in passive voice.<br>You are free to alter the sentences slightly (if a direct passive transformation is not possible), as long as the meaning of the passage remains preserved.",
+
+          "text_area": "",
+          "answer": [""]
+        }
+
+
+      ]
+    }
+  ]
+}
